@@ -1,0 +1,8 @@
+mss
+opencv-python
+numpy
+Pillow
+imagehash
+requests
+pywin32
+PyYAML
